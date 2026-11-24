@@ -11,7 +11,7 @@ Security Engineer. Offensive testing and DFIR.
 ## Certifications
 
 - **OSCP+** | **GCIH**
-- Upcoming: CRTO, OSWE
+- Upcoming: CRTO, OSWE, OSAI
 
 ## Current
 
