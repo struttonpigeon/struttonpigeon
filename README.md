@@ -31,4 +31,5 @@ Burp Suite, BloodHound, Impacket, netexec, Rubeus, Responder, Ghidra, Volatility
 - [**cobaltstrike-yara**](https://github.com/struttonpigeon/cobaltstrike-yara): 24 YARA detection rules for Cobalt Strike loaders, beacons, and post-exploitation artifacts
 
 I also built a honeypot meant for exhausting AI attackers. If you know me personally, dm and we can talk about it :)
+
 Pinned repositories are original work or amendments to exploits. Forks are reference material.
