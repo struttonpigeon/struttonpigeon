@@ -30,6 +30,8 @@ Burp Suite, BloodHound, Impacket, netexec, Rubeus, Responder, Ghidra, Volatility
 - [**OSCPToolkit**](https://github.com/struttonpigeon/OSCPToolkit): Automated offline toolkit staging for Kali with integrity verification
 - [**cobaltstrike-yara**](https://github.com/struttonpigeon/cobaltstrike-yara): 24 YARA detection rules for Cobalt Strike loaders, beacons, and post-exploitation artifacts
 
-I also built a honeypot meant for exhausting AI attackers. If you know me personally, dm and we can talk about it :)
+Private repos: (If you know me personally, dm and we can talk about it :))
+1) A honeypot meant for exhausting AI attackers. 
+2) Harness for either local llm or api for frontier models. Designed to allow the model to maximize its full capability
 
 Pinned repositories are original work or amendments to exploits. Forks are reference material.
