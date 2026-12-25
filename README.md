@@ -1,6 +1,6 @@
 # StruttonPigeon
 
-Security Engineer. I do penetration testing, DFIR and detection engineering as my day job.
+Security Engineer. I do penetration testing, DFIR and detection engineering. 
 
 ## Focus
 
